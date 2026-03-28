@@ -1,0 +1,5 @@
+deep-translator
+pyperclip
+pyttsx3
+gtts
+pygame
