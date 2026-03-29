@@ -1,0 +1,70 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["Hi", "Hello", "Hey there", "Is anyone there?", "Greetings", "Good morning", "Good afternoon"],
+      "responses": [
+        "Welcome to the University Information Assistant! How can I help you today?",
+        "Hello! I'm here to answer your questions about the university.",
+        "Hi! Ask me anything about admissions, programs, or campus life."
+      ]
+    },
+    {
+      "tag": "admissions",
+      "patterns": ["When is the admission deadline?", "How do I apply?", "Admission process", "Application dates", "When can I join?", "Enrollment info"],
+      "responses": [
+        "The application deadline for Fall 2024 is August 15th. You can apply directly through our online portal at admissions.university.edu.",
+        "To apply, please visit our admissions portal, create an account, and upload your transcripts and personal statement."
+      ]
+    },
+    {
+      "tag": "programs",
+      "patterns": ["What majors do you offer?", "List of programs", "Available courses", "Undergraduate degrees", "Graduate programs", "Departments"],
+      "responses": [
+        "We offer a wide range of programs in Engineering, Business, Arts, and Sciences. Popular majors include Computer Science, Data Analytics, and MBA.",
+        "You can find a full list of our 40+ undergraduate and graduate programs on the academic catalog page."
+      ]
+    },
+    {
+      "tag": "scholarships",
+      "patterns": ["Are there any scholarships?", "Financial aid", "Funding options", "Need-based help", "Merit scholarship", "Tuition assistance"],
+      "responses": [
+        "Yes, we offer both merit-based and need-based scholarships. Merit scholarships are automatically considered during admission, while financial aid requires a separate FAFSA filing.",
+        "Students can apply for the 'Global Excellence' scholarship which covers up to 50% of the tuition fee."
+      ]
+    },
+    {
+      "tag": "location",
+      "patterns": ["Where is the campus?", "University address", "How to get there?", "Campus map", "Location info", "Directions"],
+      "responses": [
+        "Our main campus is located at 123 University Ave, Silicon Valley, CA. You can find a detailed campus map on our website.",
+        "We have two campuses: the main campus in Silicon Valley and a downtown research center."
+      ]
+    },
+    {
+      "tag": "contact",
+      "patterns": ["How to contact you?", "Email address", "Phone number", "Help desk", "Support contact", "Office hours"],
+      "responses": [
+        "You can reach the Student Support office at +1-800-UNI-HELP or email us at info@university.edu.",
+        "Our administrative offices are open Monday to Friday, 9:00 AM to 5:00 PM."
+      ]
+    },
+    {
+      "tag": "library",
+      "patterns": ["Library hours", "When does the library open?", "Is the library 24/7?", "Access to books", "Study spaces"],
+      "responses": [
+        "The Main Library is open daily from 7:00 AM to Midnight. During finals week, it remains open 24/7 for students.",
+        "You can access our digital library and reserve study rooms through the student portal."
+      ]
+    },
+    {
+      "tag": "thanks",
+      "patterns": ["Thank you", "Thanks", "That was helpful", "Bye", "See you later", "Appreciate it"],
+      "responses": [
+        "You're very welcome! If you have more questions, feel free to ask.",
+        "Glad I could help. Have a great day!",
+        "Happy to assist. Goodbye!"
+      ]
+    }
+  ]
+}

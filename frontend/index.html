@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>University FAQ Assistant | Smart Chatbot</title>
+    <meta name="description" content="Get instant answers about admissions, programs, and campus life with our AI-powered FAQ chatbot.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- Lucide Icons (Simple & Clean) -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <main class="app-container">
+        <header>
+            <div class="logo-icon">
+                <i data-lucide="graduation-cap" style="color: white; width: 20px; height: 20px;"></i>
+            </div>
+            <div class="header-info">
+                <h1>UniGuide Assistant</h1>
+                <div class="status-indicator">
+                    <span class="dot"></span>
+                    <span>Ready to help you</span>
+                </div>
+            </div>
+        </header>
+
+        <section id="chat-messages">
+            <!-- Messages will be injected here -->
+            <div class="message bot-message">
+                Hello! I'm your University Guide. You can ask me about admissions, programs, scholarships, or library hours. How can I help you today?
+            </div>
+        </section>
+
+        <section class="suggestions" id="suggestions">
+            <div class="chip" onclick="setInput('Admission deadline')">Admission deadline</div>
+            <div class="chip" onclick="setInput('Available programs')">Available programs</div>
+            <div class="chip" onclick="setInput('Scholarships')">Scholarships</div>
+            <div class="chip" onclick="setInput('Library hours')">Library hours</div>
+        </section>
+
+        <form class="input-container" id="chat-form">
+            <input type="text" id="user-input" placeholder="Type your question here..." autocomplete="off">
+            <button type="submit" id="send-btn">
+                <i data-lucide="send" style="width: 20px; height: 20px;"></i>
+            </button>
+        </form>
+    </main>
+
+    <script src="script.js"></script>
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+        
+        function setInput(text) {
+            document.getElementById('user-input').value = text;
+            document.getElementById('user-input').focus();
+        }
+    </script>
+</body>
+</html>
